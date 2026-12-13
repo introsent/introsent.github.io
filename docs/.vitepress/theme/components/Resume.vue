@@ -60,6 +60,17 @@
           </div>
         </div>
         <div class="cv-item">
+          <div class="cv-when">2023 to 2026</div>
+          <div>
+            <h3 class="pf-h3">Founder &amp; chairman · C++ Excellence Guild, Howest DAE</h3>
+            <p class="cv-sub">
+              Created the guild and ran it as chairman for three years while studying. Received a certificate of
+              appreciation for outstanding contributions to the DAE community.
+              <a class="pf-link" href="/images/certificates/howest-cpp-guild.webp" target="_blank" rel="noopener">View certificate</a>
+            </p>
+          </div>
+        </div>
+        <div class="cv-item">
           <div class="cv-when">2011 to 2023</div>
           <div>
             <h3 class="pf-h3">Riga Zolitude Gymnasium</h3>
@@ -79,6 +90,7 @@
       <div>
         <h2 class="pf-label pf-label--accent">Achievements</h2>
         <ul class="pf-list cv-list">
+          <li><strong>Howest certificate of appreciation.</strong> C++ Excellence Guild chairman, for outstanding contributions to the DAE community.</li>
           <li><strong>KSIM, 3rd place.</strong> Team competition in informatics and mathematics.</li>
           <li><strong>Oribot.</strong> Finals of the programming competition.</li>
         </ul>

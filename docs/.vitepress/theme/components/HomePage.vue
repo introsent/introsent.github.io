@@ -162,6 +162,40 @@
     </div>
   </section>
 
+  <!-- Recognition -->
+  <section id="recognition" class="pf-section anchor">
+    <div class="pf">
+      <div class="pf-head">
+        <span class="pf-label pf-label--accent">Recognition</span>
+        <h2 class="pf-h2">Founder and chairman of the C++ Excellence Guild</h2>
+      </div>
+      <div class="recog">
+        <a class="recog-cert" href="/images/certificates/howest-cpp-guild.webp" target="_blank" rel="noopener">
+          <img
+              src="/images/certificates/howest-cpp-guild-thumb.webp"
+              alt="Howest certificate of appreciation presented to Ivans Minajevs, C++ Excellence Guild chairman, for outstanding contributions to the DAE community"
+              width="800"
+              height="561"
+              loading="lazy"
+              decoding="async"
+          />
+          <span class="recog-zoom">Open full size</span>
+        </a>
+        <div class="recog-text">
+          <p class="pf-label">Howest Digital Arts &amp; Entertainment · 2023 – 2026</p>
+          <p class="pf-text">
+            While studying at Howest DAE I created the <strong>C++ Excellence Guild</strong> and ran it as its chairman for
+            three years.
+          </p>
+          <p class="pf-text">
+            Howest and the DAE Community Team presented me with a <strong>certificate of appreciation</strong> for
+            outstanding contributions to the DAE community.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Own projects -->
   <section class="pf-section">
     <div class="pf">
@@ -211,6 +245,7 @@
 
           <dl class="about-facts">
             <div><dt class="pf-label">Education</dt><dd>Howest DAE, Game Development, 2023 to 2026</dd></div>
+            <div><dt class="pf-label">Community</dt><dd><a class="pf-link" href="#recognition">Founder and chairman, C++ Excellence Guild</a>, 2023 to 2026</dd></div>
             <div><dt class="pf-label">Languages</dt><dd>English (C1), Latvian (C1), Russian (C2)</dd></div>
             <div><dt class="pf-label">Competitions</dt><dd>KSIM informatics &amp; maths team competition, 3rd place · Oribot programming finals</dd></div>
           </dl>
@@ -554,6 +589,67 @@ onMounted(() => {
   margin-top: 32px;
 }
 
+/* ---------- Recognition ---------- */
+.recog {
+  display: grid;
+  gap: 28px;
+  align-items: center;
+}
+
+@media (min-width: 860px) {
+  .recog {
+    grid-template-columns: 1.15fr 1fr;
+    gap: 48px;
+  }
+}
+
+.recog-cert {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: var(--pf-radius);
+  background: #000;
+}
+
+.recog-cert img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.15s;
+}
+
+.recog-zoom {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: rgb(0 0 0 / 0.7);
+  color: #fff;
+  font-family: var(--pf-font-meta);
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.recog-cert:hover .recog-zoom,
+.recog-cert:focus-visible .recog-zoom {
+  opacity: 1;
+}
+
+.recog-cert:hover img {
+  opacity: 0.92;
+}
+
+.recog-text .pf-label {
+  margin: 0 0 12px;
+}
+
+.recog-text .pf-text + .pf-text {
+  margin-top: 1em;
+}
+
 /* ---------- Reference ---------- */
 .ref-label {
   margin-bottom: 24px;
@@ -607,7 +703,7 @@ onMounted(() => {
 
 @media (min-width: 768px) {
   .about-facts {
-    grid-template-columns: 1fr 1fr 1.4fr;
+    grid-template-columns: 1fr 1fr;
     gap: 24px;
   }
 }
